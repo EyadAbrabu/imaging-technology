@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "shape": [
+    1280,
+    960,
+    3
+  ],
+  "mse_definition": "Mean squared error over all RGB values, 0-255 scale; lower is closer to the original.",
+  "noise_input_mse": 1080.7028770616319,
+  "median_result_mse": 9.690762803819444,
+  "gaussian_result_mse": 113.17296549479167,
+  "dark_input_mse": 2178.4250933159724,
+  "gamma_result_mse": 5.387153591579861,
+  "gamma_caveat": "The dark input was generated with exponent 2. Gamma 0.5 approximately reverses this known degradation; integer rounding loses some information. This is not a claim about arbitrary dark photos."
+}
